@@ -301,34 +301,3 @@
 
 (define-read-only (get-proposal (proposal-id uint))
     (map-get? governance-proposals proposal-id))
-
-
-;; title: solar-garden
-;; version:
-;; summary:
-;; description:
-
-;; traits
-;;
-
-;; token definitions
-;;
-
-;; constants
-;;
-
-;; data vars
-;;
-
-;; data maps
-;;
-
-;; public functions
-;;
-
-;; read only functions
-;;
-
-;; private functions
-;;
-
